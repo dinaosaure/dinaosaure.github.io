@@ -224,8 +224,8 @@ a.tag:hover { color: var(--text); border-color: var(--focus-border); text-decora
 @keyframes blink { 50% { opacity: 0; } }
 
 .hero h1 {
-    font-size: clamp(2.4rem, 5.5vw, 4.25rem);
-    font-weight: 800;
+    font-size: clamp(2rem, 3.6vw, 2.9rem);
+    font-weight: 700;
     letter-spacing: -.02em;
     margin-bottom: .3em;
 }
