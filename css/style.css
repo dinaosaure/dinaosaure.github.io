@@ -353,10 +353,19 @@ a.tag:hover { color: var(--text); border-color: var(--focus-border); text-decora
 .section-footer { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
 .muted { color: var(--text-2); }
 
-/* ---------- Contact ---------- */
+/* ---------- Contact call-to-action (end of projects) ---------- */
 
-.contact-links { list-style: none; padding: 0; margin: 1.5rem 0 0; display: flex; flex-wrap: wrap; gap: .75rem; }
-.contact-links .btn i { font-size: 1rem; }
+.cta-contact {
+    margin-top: clamp(3rem, 6vw, 4.5rem);
+    padding-top: 2rem;
+    border-top: 1px dashed var(--card-border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 2rem;
+}
+.cta-contact .lead { margin: 0; }
 
 /* ---------- i3status (footer) ---------- */
 
