@@ -263,7 +263,14 @@ a.tag:hover { color: var(--text); border-color: var(--focus-border); text-decora
     gap: 1.5rem;
     align-items: center;
 }
-.fastfetch img { width: clamp(110px, 12vw, 170px); height: auto; clip-path: circle(45.5% at 50% 48.5%); }
+.ff-logo {
+    margin: 0;
+    font-family: var(--font-mono);
+    font-size: clamp(.8rem, 1.1vw, 1rem);
+    line-height: 1.25;
+    font-weight: 700;
+    color: var(--accent);
+}
 .ff-info { margin: 0; line-height: 1.75; }
 .ff-info .host { color: var(--accent); font-weight: 700; }
 .ff-info .at { color: var(--raspberry); }
@@ -281,9 +288,8 @@ a.tag:hover { color: var(--text); border-color: var(--focus-border); text-decora
     display: grid;
     grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
     gap: 1.5rem;
-    align-items: start;
+    align-items: stretch; /* cards on the same row share the same height */
 }
-.about-grid .stack { display: grid; gap: 1.5rem; }
 .skill-group + .skill-group { margin-top: 1.1rem; }
 .skill-group h4 {
     font-family: var(--font-mono);
@@ -299,7 +305,9 @@ a.tag:hover { color: var(--text); border-color: var(--focus-border); text-decora
 .lang-list li:last-child { border-bottom: 0; }
 .lang-list .lvl { font-family: var(--font-mono); font-size: .8rem; color: var(--text-2); text-align: right; }
 
-.starter-pack { width: 100%; height: auto; border: 1px solid var(--card-border); }
+.offcode { display: grid; grid-template-columns: 1fr 120px; gap: 1.25rem; align-items: start; }
+.starter-pack { width: 120px; height: auto; border: 1px solid var(--card-border); transition: border-color .15s; }
+.offcode a:hover .starter-pack { border-color: var(--focus-border); }
 
 /* ---------- Grids ---------- */
 
@@ -440,7 +448,7 @@ hr.section-sep { border: 0; border-top: 1px dashed var(--card-border); margin: 2
     .main-nav a { line-height: 34px; }
     html { scroll-padding-top: 90px; }
     .fastfetch { grid-template-columns: 1fr; }
-    .fastfetch img { width: 96px; }
+    .ff-logo { font-size: .8rem; }
     .term-body { padding: 1rem; }
     .status > * + *::before { margin: 0 .5ch; }
 }
