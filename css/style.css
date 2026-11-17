@@ -132,12 +132,12 @@ p { margin: 0 0 1em; }
 
 .cmd-title {
     font-family: var(--font-mono);
-    font-size: clamp(1.25rem, 2.2vw, 1.6rem);
-    font-weight: 700;
-    color: var(--accent);
-    margin-bottom: 1.75rem;
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: var(--text-2);
+    margin-bottom: 1.5rem;
 }
-.cmd-title .ps1 { color: var(--text-2); font-weight: 400; margin-right: .5ch; }
+.cmd-title .path { color: var(--accent); }
 
 .lead { color: var(--text-2); max-width: 70ch; }
 
