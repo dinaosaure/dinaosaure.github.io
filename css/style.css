@@ -371,6 +371,7 @@ a.tag:hover { color: var(--text); border-color: var(--focus-border); text-decora
 /* ---------- i3status (footer) ---------- */
 
 .site-footer {
+    position: relative;
     background: var(--bar-bg);
     color: var(--bar-text);
     font-family: var(--font-mono);
@@ -390,6 +391,21 @@ a.tag:hover { color: var(--text); border-color: var(--focus-border); text-decora
 .site-footer .copy { color: var(--bar-muted); }
 .status { display: flex; flex-wrap: wrap; align-items: center; }
 .status > * + *::before { content: "|"; color: var(--bar-muted); margin: 0 .75ch; }
+
+/* The dinosaur peeking over the status bar */
+.footer-dino {
+    position: absolute;
+    right: var(--gutter);
+    bottom: calc(100% - 14px);
+    width: 96px;
+    height: auto;
+    transform: translateY(8px);
+    transition: transform .4s ease;
+    pointer-events: none;
+}
+.site-footer:hover .footer-dino { transform: translateY(0); }
+@media (max-width: 640px) { .footer-dino { width: 68px; } }
+@media (prefers-reduced-motion: reduce) { .footer-dino { transition: none; } }
 
 /* ---------- Project detail pages ---------- */
 

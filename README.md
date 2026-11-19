@@ -12,7 +12,7 @@ Inspired by my Arch Linux + i3 desktop:
 - top bar styled like i3bar, sections as numbered workspaces
 - an Alacritty window running `fastfetch` in the hero
 - section titles written as shell commands (`cat about.md`, `ls projects/`)
-- footer styled like i3status, with a live clock
+- footer styled like i3status, with a live clock (and a dino peeking over it)
 
 Fonts: Inter (text) and JetBrains Mono (terminal details).
 Colors are defined as CSS variables at the top of `css/style.css`.
