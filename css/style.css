@@ -341,6 +341,7 @@ a.tag:hover { color: var(--text); border-color: var(--focus-border); text-decora
 .project-card:hover { text-decoration: none; }
 .project-card img {
     width: 100%;
+    height: auto;
     aspect-ratio: 16 / 9;
     object-fit: cover;
     border-bottom: 1px solid var(--card-border);

@@ -8,15 +8,23 @@
     <meta name="keywords" content="Dina DIDOUCHE, EPITA, JCDecaux, DevOps, Platform Engineering, Java, Jenkins, CI/CD, Linux, portfolio">
     <meta name="author" content="Dina DIDOUCHE">
 
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dina-didouche.fr/">
+    <meta property="og:title" content="Dina DIDOUCHE · DevOps and Platform Engineering">
+    <meta property="og:description" content="Engineering student at EPITA, apprentice at JCDecaux. DevOps and Platform Engineering.">
+    <meta property="og:image" content="https://dina-didouche.fr/images/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
     <title>Dina DIDOUCHE · DevOps and Platform Engineering</title>
 
-    <link rel="icon" type="image/png" href="images/profilepictransparent.png">
-    <link rel="apple-touch-icon" href="images/profilepic.png">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -53,8 +61,10 @@
                     </p>
                     <div class="btn-row">
                         <a href="#projects" class="btn">See my projects</a>
+                        <!-- CV masqués en attendant la mise à jour : retirer les marques de commentaire pour les réafficher
                         <a href="CV Dina Didouche - EN.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Resume (EN)</a>
                         <a href="CV Dina Didouche - FR.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Resume (FR)</a>
+                        -->
                     </div>
                 </div>
 
@@ -175,8 +185,8 @@
                                 <h3>Away from the keyboard</h3>
                                 <p class="muted">Twelve years at the conservatory: violin, piano, singing and orchestra.</p>
                             </div>
-                            <a href="images/StarterPack.png" target="_blank" rel="noopener noreferrer" title="See my starter pack full size">
-                                <img src="images/StarterPack.png" alt="My starter pack" class="starter-pack" loading="lazy" width="1024" height="1536">
+                            <a href="images/StarterPack.webp" target="_blank" rel="noopener noreferrer" title="See my starter pack full size">
+                                <img src="images/thumbs/starterpack.webp" alt="My starter pack" class="starter-pack" loading="lazy" width="240" height="360">
                             </a>
                         </div>
                 </div>
@@ -285,8 +295,17 @@
             <div class="container">
                 <h2 class="cmd-title"><span class="ps1"><span class="path">~/dina</span> $ </span>ls projects/</h2>
                 <div class="grid">
+                    <a href="https://github.com/dinaosaure/dotfiles-dinaosaure" target="_blank" rel="noopener noreferrer" class="card project-card">
+                        <img src="images/thumbs/dotfiles.webp" alt="Custom i3lock lock screen: black background, pink ring, clock" loading="lazy" width="800" height="450">
+                        <div class="body">
+                            <h3>dotfiles</h3>
+                            <p>My Arch Linux + i3 setup, versioned: i3, i3status, Alacritty, and a custom i3lock-color lock screen launchable from dmenu. Work in progress.</p>
+                            <ul class="tags"><li class="tag">i3</li><li class="tag">Shell</li><li class="tag">Arch Linux</li></ul>
+                            <span class="open">→ github</span>
+                        </div>
+                    </a>
                     <a href="projects/devs.html" class="card project-card">
-                        <img src="images/projects/DevsPreview.png" alt="Devs game preview" loading="lazy">
+                        <img src="images/thumbs/devs.webp" width="800" height="450" alt="Devs game preview" loading="lazy">
                         <div class="body">
                             <h3>Devs, rogue-like video game</h3>
                             <p>Project lead on a rogue-like game built during the first year at EPITA.</p>
@@ -294,19 +313,11 @@
                         </div>
                     </a>
                     <a href="projects/greenwatch.html" class="card project-card">
-                        <img src="images/projects/greenwatch/GreenWatch.jpg" alt="GreenWatch app preview" loading="lazy">
+                        <img src="images/thumbs/greenwatch.webp" width="800" height="450" alt="GreenWatch app preview" loading="lazy">
                         <div class="body">
                             <h3>GreenWatch</h3>
                             <p>Flutter mobile app monitoring droughts and floods (real-time data, sensors, satellite imagery). Built during the UPM semester.</p>
                             <ul class="tags"><li class="tag">Flutter</li><li class="tag">Dart</li></ul>
-                        </div>
-                    </a>
-                    <a href="projects/afit.html" class="card project-card">
-                        <img src="images/projects/afit-project-image.jpg" alt="AFIT project illustration" loading="lazy">
-                        <div class="body">
-                            <h3>AFIT</h3>
-                            <p>Advanced arithmetic algorithms implemented in OCaml (EPITA, 2023-2024).</p>
-                            <ul class="tags"><li class="tag">OCaml</li></ul>
                         </div>
                     </a>
                 </div>
@@ -316,7 +327,7 @@
 
                 <div class="cta-contact">
                     <p class="lead">A question, a DevOps or Platform Engineering opportunity, or just want to chat? Drop me a line.</p>
-                    <a href="mailto:dina.didouche@epita.fr" class="btn"><i class="fas fa-envelope" aria-hidden="true"></i> dina.didouche@epita.fr</a>
+                    <a href="mailto:dina.didouche@epita.fr" class="btn">✉ dina.didouche@epita.fr</a>
                 </div>
             </div>
         </section>
