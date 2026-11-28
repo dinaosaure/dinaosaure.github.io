@@ -1,7 +1,7 @@
 # dina-didouche.fr
 
 Personal portfolio of Dina DIDOUCHE, engineering student at EPITA and apprentice at JCDecaux,
-focused on DevOps and Platform Engineering.
+aspiring DevSecOps engineer.
 
 Live at **https://dina-didouche.fr** (GitHub Pages, custom domain via `CNAME`).
 
