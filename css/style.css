@@ -312,6 +312,55 @@ a.tag:hover { color: var(--text); border-color: var(--focus-border); text-decora
 .hobbies strong { display: block; color: var(--text); font-weight: 600; }
 .hobbies span:not(.emoji) { color: var(--text-2); font-size: .95rem; }
 
+/* ---------- Education timeline (git log --graph) ---------- */
+
+.timeline { list-style: none; margin: 0; padding: 0; max-width: 980px; }
+.tl-item {
+    position: relative;
+    display: grid;
+    grid-template-columns: 11rem 1fr;
+    gap: 0 2.5rem;
+    padding-bottom: 2rem;
+}
+.tl-item:last-child { padding-bottom: 0; }
+/* the rail */
+.tl-item::before {
+    content: "";
+    position: absolute;
+    left: calc(11rem + 1.25rem - 1px);
+    top: .55rem;
+    bottom: -.55rem;
+    width: 2px;
+    background: var(--card-border);
+}
+.tl-item:last-child::before { display: none; }
+/* the commit dot */
+.tl-item::after {
+    content: "";
+    position: absolute;
+    left: calc(11rem + 1.25rem - 6px);
+    top: .3rem;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--bg);
+    border: 2px solid var(--accent);
+    box-sizing: border-box;
+}
+.tl-item.current::after { background: var(--accent); box-shadow: 0 0 0 4px rgba(231, 143, 179, .2); }
+.tl-item .meta { grid-column: 1; grid-row: 1 / span 3; text-align: right; margin: 0; padding-top: .15rem; }
+.tl-item > :not(.meta) { grid-column: 2; }
+.tl-item h3 { margin-top: 0; }
+.tl-item .org { margin-bottom: .25rem; }
+.tl-item .muted { margin: 0; }
+
+@media (max-width: 640px) {
+    .tl-item { grid-template-columns: 1fr; padding-left: 1.75rem; }
+    .tl-item::before { left: 5px; }
+    .tl-item::after { left: 0; }
+    .tl-item .meta, .tl-item > :not(.meta) { grid-column: 1; grid-row: auto; text-align: left; }
+}
+
 /* ---------- Grids ---------- */
 
 .grid {
