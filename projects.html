@@ -3,166 +3,147 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projects by Dina DIDOUCHE: video game, mobile apps, algorithms, web.">
+    <meta name="author" content="Dina DIDOUCHE">
+    <title>Projects · Dina DIDOUCHE</title>
 
-    <title>All Projects - Dina DIDOUCHE</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 
-    <!-- Link to the CSS stylesheet -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-
-    <!-- --- Favicons --- -->
-    <link rel="icon" type="image/jpeg" sizes="32x32" href="images/profile.jpg">
-    <link rel="icon" type="image/jpeg" sizes="16x16" href="images/profile.jpg">
-    <link rel="apple-touch-icon" sizes="180x180" href="images/profile.jpg">
-    <link rel="icon" type="image/jpeg" sizes="192x192" href="images/profile.jpg">
-    <link rel="icon" type="image/jpeg" sizes="512x512" href="images/profile.jpg">
-    <link rel="shortcut icon" href="images/profile.jpg">
-
-     <!-- Font Awesome CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
 </head>
 <body>
 
-    <!-- ----- HEADER / NAVIGATION ----- -->
     <header class="site-header">
         <div class="container">
-             <button class="theme-toggle" aria-label="Toggle theme">
-                <i class="fas fa-moon"></i>
-            </button>
-            <a href="index.html" class="site-logo">
-                <span class="logo-dino-emoji" aria-hidden="true">🦕</span>
-                Dina DIDOUCHE
-            </a>
-            <nav class="main-nav">
+            <a href="index.html" class="site-logo">dinaosaure</a>
+            <nav class="main-nav" aria-label="Main navigation">
                 <ul>
-                    <li><a href="index.html#accueil">Home</a></li>
-                    <li><a href="index.html#a-propos">About</a></li>
-                    <li><a href="index.html#education">Education</a></li>
-                    <li><a href="index.html#experience">Experience</a></li>
-                    <li><a href="projects.html">Projects</a></li>
-                    <li><a href="index.html#contact">Contact</a></li>
+                    <li><a href="index.html#home">1 home</a></li>
+                    <li><a href="index.html#about">2 about</a></li>
+                    <li><a href="index.html#education">3 education</a></li>
+                    <li><a href="index.html#experience">4 experience</a></li>
+                    <li><a href="projects.html" aria-current="page">5 projects</a></li>
                 </ul>
-                <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
             </nav>
         </div>
     </header>
 
-    <!-- ----- MAIN CONTENT ----- -->
     <main>
-
-        <!-- --- All Projects Section --- -->
-        <section id="all-projects" class="projects-section light-section">
+        <section class="section">
             <div class="container">
-                <h2> All Projects </h2>
-                <p class="lead-paragraph" style="text-align: center; margin-top: -2rem; margin-bottom: 3rem;">
-                    Click on any project card to view full details.
-                </p>
-                <div class="project-grid">
+                <h1 class="cmd-title"><span class="ps1"><span class="path">~/dina</span> $ </span>ls -a projects/</h1>
+                <p class="lead" style="margin-bottom:2rem">Click a project to see the details.</p>
 
-                     <!-- 1. Projet Devs -->
-                    <a href="projects/devs.html" class="project-card scroll-reveal" style="text-decoration: none;">
-                        <img src="images/projects/DevsPreview.png" alt="Devs Game Preview">
-                        <div style="padding: 1.5rem;">
-                            <h3>Video Game "Devs" (EPITA Project)</h3>
-                            <p>Project lead for the creation of a rogue-like game named "Devs" during the 1st year programming curriculum.</p>
-                            <div class="project-tags">
-                                <span class="tag">C#</span>
-                                <span class="tag">Godot</span>
-                            </div>
+                <div class="grid">
+
+                    <!--
+                    ===== AJOUTER UN PROJET (texte en anglais) =====
+                    Les cartes vont du plus récent au plus ancien : copie ce bloc en premier, retire les marques de commentaire et remplis :
+                    lien vers la page du projet (ou le repo GitHub), image (16:9 de préférence),
+                    titre, une ou deux phrases, et les technos en tags.
+                    Pense aussi à l'ajouter sur la page d'accueil si c'est un projet phare.
+
+                    <a href="projects/mon-projet.html" class="card project-card">
+                        <img src="images/projects/mon-projet.png" alt="My project preview" loading="lazy">
+                        <div class="body">
+                            <h3>Nom du projet</h3>
+                            <p>Ce que fait le projet et ce que j'y ai fait.</p>
+                            <ul class="tags"><li class="tag">Tech 1</li><li class="tag">Tech 2</li></ul>
+                        </div>
+                    </a>
+                    -->
+
+                    <a href="https://github.com/dinaosaure/dotfiles-dinaosaure" target="_blank" rel="noopener noreferrer" class="card project-card">
+                        <img src="images/thumbs/dotfiles.webp" alt="Custom i3lock lock screen: black background, pink ring, clock" loading="lazy" width="800" height="450">
+                        <div class="body">
+                            <h3>dotfiles</h3>
+                            <p>My Arch Linux + i3 setup, versioned: i3, i3status, Alacritty, and a custom i3lock-color lock screen launchable from dmenu. Work in progress.</p>
+                            <ul class="tags"><li class="tag">i3</li><li class="tag">Shell</li><li class="tag">Arch Linux</li></ul>
+                            <span class="open">→ github</span>
                         </div>
                     </a>
 
-                     <!-- 2. Project AFIT -->
-                    <a href="projects/afit.html" class="project-card scroll-reveal" style="text-decoration: none;">
-                        <img src="images/projects/afit-project-image.jpg" alt="AFIT Project Abstract Image">
-                        <div style="padding: 1.5rem;">
-                            <h3>AFIT (EPITA Project)</h3>
-                            <p>Transcription of advanced arithmetic algorithms into the OCaml language. (2023-2024)</p>
-                            <div class="project-tags">
-                                <span class="tag">OCaml</span>
-                            </div>
+                    <a href="projects/mywebsite.html" class="card project-card">
+                        <img src="images/thumbs/website.webp" width="800" height="450" alt="Screenshot of this website" loading="lazy">
+                        <div class="body">
+                            <h3>This website</h3>
+                            <p>Portfolio written in HTML, CSS and JavaScript, hosted on GitHub Pages. Screenshot: the first version.</p>
+                            <ul class="tags"><li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">JavaScript</li></ul>
                         </div>
                     </a>
 
-                    <!-- 3. Projet Hidden Palace -->
-                    <a href="projects/hiddenpalace.html" class="project-card scroll-reveal" style="text-decoration: none;">
-                        <img src="images/projects/OCR.png" alt="S3 Project Preview">
-                        <div style="padding: 1.5rem;">
-                            <h3>S3 Project - "Hidden Palace"</h3>
-                            <p>Project lead for implementing a word search solver in C, responsible for neural network development.</p>
-                            <div class="project-tags">
-                                <span class="tag">C</span>
-                                <span class="tag">Neural Network</span>
-                            </div>
+                    <a href="projects/imctrack.html" class="card project-card">
+                        <img src="images/thumbs/imctrack.webp" width="800" height="450" alt="IMCTrack app preview" loading="lazy">
+                        <div class="body">
+                            <h3>IMCTrack, Android app</h3>
+                            <p>Android app in Kotlin, built for the mobile development course during the UPM semester (2025).</p>
+                            <ul class="tags"><li class="tag">Kotlin</li><li class="tag">Android</li></ul>
                         </div>
                     </a>
 
-                    <!-- 4. Projet Kotlin -->
-                    <a href="projects/imctrack.html" class="project-card scroll-reveal" style="text-decoration: none;">
-                        <img src="images/projects/IMCTrack.jpg" alt="Kotlin App Preview">
-                        <div style="padding: 1.5rem;">
-                            <h3>Kotlin Android App (UPM Semester)</h3>
-                            <p>Developed an Android mobile application in Kotlin during the Mobile App Development course (UPM international semester, 2025). Applied advanced mobile development concepts.</p>
-                            <div class="project-tags">
-                                <span class="tag">Kotlin</span>
-                                <span class="tag">Android</span>
-                            </div>
+                    <a href="projects/greenwatch.html" class="card project-card">
+                        <img src="images/thumbs/greenwatch.webp" width="800" height="450" alt="GreenWatch app preview" loading="lazy">
+                        <div class="body">
+                            <h3>GreenWatch</h3>
+                            <p>Flutter mobile app monitoring droughts and floods (real-time data, sensors, satellite imagery). Built during the UPM semester.</p>
+                            <ul class="tags"><li class="tag">Flutter</li><li class="tag">Dart</li></ul>
                         </div>
                     </a>
 
-                     <!-- 5. Projet Flutter - GreenWatch -->
-                     <a href="projects/greenwatch.html" class="project-card scroll-reveal" style="text-decoration: none;">
-                        <img src="images/projects/greenwatch/GreenWatch.jpg" alt="GreenWatch App Preview">
-                        <div style="padding: 1.5rem;">
-                            <h3>GreenWatch - Environmental Monitoring App (UPM Semester)</h3>
-                            <p>Flutter-based mobile app monitoring drought/flood impacts via real-time data, sensors & satellite imagery. Designed during international semester in Madrid at UPM.</p>
-                             <div class="project-tags">
-                                <span class="tag">Flutter</span>
-                                <span class="tag">Dart</span>
-                             </div>
+                    <a href="projects/hiddenpalace.html" class="card project-card">
+                        <img src="images/thumbs/hiddenpalace.webp" width="800" height="450" alt="Hidden Palace project preview" loading="lazy">
+                        <div class="body">
+                            <h3>Hidden Palace (S3 project)</h3>
+                            <p>Word search solver in C. Project lead, in charge of the neural network for character recognition.</p>
+                            <ul class="tags"><li class="tag">C</li><li class="tag">neural network</li></ul>
                         </div>
                     </a>
 
-                    <!-- 6. Projet Website -->
-                    <a href="projects/mywebsite.html" class="project-card scroll-reveal" style="text-decoration: none;">
-                        <img src="images/projects/Website.png" alt="Website Screenshot">
-                        <div style="padding: 1.5rem;">
-                            <h3>Personal Website (This Site)</h3>
-                            <p>The website you are currently viewing! Built from scratch using HTML, CSS, and JavaScript to showcase my projects, skills, and experience. Hosted directly on GitHub Pages.</p>
-                            <div class="project-tags">
-                                <span class="tag">HTML</span>
-                                <span class="tag">CSS</span>
-                                <span class="tag">JavaScript</span>
-                            </div>
+                    <a href="projects/afit.html" class="card project-card">
+                        <img src="images/thumbs/afit.webp" width="800" height="450" alt="AFIT project illustration" loading="lazy">
+                        <div class="body">
+                            <h3>AFIT</h3>
+                            <p>Advanced arithmetic algorithms implemented in OCaml (EPITA, 2023-2024).</p>
+                            <ul class="tags"><li class="tag">OCaml</li></ul>
                         </div>
                     </a>
 
-                    <!-- ------------------------------ -->
+                    <a href="projects/devs.html" class="card project-card">
+                        <img src="images/thumbs/devs.webp" width="800" height="450" alt="Devs game preview" loading="lazy">
+                        <div class="body">
+                            <h3>Devs, rogue-like video game</h3>
+                            <p>Project lead on a rogue-like game built during the first year at EPITA.</p>
+                            <ul class="tags"><li class="tag">C#</li><li class="tag">Godot</li></ul>
+                        </div>
+                    </a>
 
                 </div>
 
-                <!-- --- MESSAGE "COMING SOON" --- -->
-                <p class="coming-soon-message scroll-reveal">More projects coming soon...</p>
-                <!-- ---------------------------------------- -->
-
-                 <a href="index.html" class="cta-button see-all-button">Back to Home</a>
-
+                <div class="section-footer">
+                    <a href="index.html" class="btn btn-secondary">cd ~</a>
+                    <span class="muted mono">more projects coming soon…</span>
+                </div>
             </div>
         </section>
-
     </main>
 
-    <!-- ----- FOOTER ----- -->
     <footer class="site-footer">
+        <img class="footer-dino" src="images/dinos/peeking-dino.svg" alt="" width="96" height="96">
         <div class="container">
-            <p>© <span id="current-year">2025</span> Dina DIDOUCHE. All rights reserved.</p>
-            <p><a href="LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a></p>
-            <img src="images/dinos/peeking-dino.svg" alt="" class="footer-dino">
+            <span class="copy">© <span id="current-year">2026</span> Dina DIDOUCHE · <a href="LICENSE">MIT</a></span>
+            <div class="status">
+                <a href="https://github.com/dinaosaure" target="_blank" rel="noopener noreferrer">github</a>
+                <a href="https://www.linkedin.com/in/dina-didouche" target="_blank" rel="noopener noreferrer">linkedin</a>
+                <a href="mailto:dina.didouche@epita.fr">mail</a>
+                <time class="clock"></time>
+            </div>
         </div>
     </footer>
 
-    <!-- Link to JavaScript file -->
     <script src="js/script.js"></script>
-
 </body>
 </html>
