@@ -488,7 +488,7 @@ hr.section-sep { border: 0; border-top: 1px dashed var(--card-border); margin: 2
 .media-gallery {
     display: grid;
     gap: 1.25rem;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr));
     margin: 1.5rem 0 2rem;
 }
 .media-gallery figure { margin: 0; }
@@ -520,3 +520,7 @@ hr.section-sep { border: 0; border-top: 1px dashed var(--card-border); margin: 2
     html { scroll-behavior: auto; }
     .cursor { animation: none; }
 }
+
+/* keep tall phone screenshots within the screen */
+.media-gallery figure img,
+.media-gallery figure video { display: block; width: auto; max-width: 100%; max-height: 720px; }
