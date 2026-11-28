@@ -308,9 +308,8 @@ a.tag:hover { color: var(--text); border-color: var(--focus-border); text-decora
 .hobbies { list-style: none; margin: 0; padding: 0; }
 .hobbies li { display: flex; gap: .9rem; align-items: flex-start; padding: .55rem 0; border-bottom: 1px dashed #2c2c3a; }
 .hobbies li:last-child { border-bottom: 0; }
-.hobbies .emoji { font-size: 1.3rem; line-height: 1.4; flex: none; width: 1.6rem; text-align: center; }
 .hobbies strong { display: block; color: var(--text); font-weight: 600; }
-.hobbies span:not(.emoji) { color: var(--text-2); font-size: .95rem; }
+.hobbies span { color: var(--text-2); font-size: .95rem; }
 
 /* ---------- Education timeline (git log --graph) ---------- */
 
